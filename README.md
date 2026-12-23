@@ -3,11 +3,11 @@
 <h3 align="center">B.Tech CSE Student | Aspiring Software Developer</h3>
 
 <p align="center">
-  Learning, creating and growing through technology 🚀
+  Learning, building and growing through technology. 🚀
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=khushidaf&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=khushidaf&label=Profile%20Views&color=8A63D2&style=flat" alt="Profile Views"/>
 </p>
 
 ---
@@ -23,10 +23,10 @@
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Languages & Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,git,github,vscode" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,git,github,vscode" alt="Languages and Tools"/>
 </p>
 
 ---
@@ -34,13 +34,13 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=khushidaf&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushidaf&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=khushidaf&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushidaf&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/khushidaf?style=for-the-badge&logo=github&label=Total%20Stars&color=8A63D2" alt="Total Stars"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkhushidaf&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=blue" alt="Public Repositories"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkhushidaf&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=8A63D2" alt="Public Repositories"/>
 </p>
 
 ---
@@ -48,7 +48,7 @@
 ## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=khushidaf&theme=tokyonight&hide_border=true" width="75%" alt="Contribution Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=khushidaf&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Streak"/>
 </p>
 
 ---
@@ -60,9 +60,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/khushidaf">
-    View my GitHub contributions
-  </a>
+  <i>Every contribution counts. Keep learning and keep building!</i>
 </p>
 
 ---
@@ -71,9 +69,10 @@
 
 ### 🚌 Smart Campus Bus Tracking System
 
-A project focused on improving campus transportation through digital bus tracking and management.
+A campus transportation management project designed to make college transportation easier and more organized.
 
-**Features:**
+**Key Features:**
+
 - 📍 Live bus location tracking
 - 🚌 Bus routes and schedules
 - 👨‍🎓 Student management
@@ -82,7 +81,7 @@ A project focused on improving campus transportation through digital bus trackin
 
 <p align="center">
   <a href="https://jit-bus-tracker.vercel.app/">
-    <img src="https://img.shields.io/badge/View%20Live%20Project-Visit%20Website-8A63D2?style=for-the-badge" alt="Live Project"/>
+    <img src="https://img.shields.io/badge/Live%20Project-Visit%20Website-8A63D2?style=for-the-badge" alt="Live Project"/>
   </a>
 </p>
 
@@ -91,8 +90,12 @@ A project focused on improving campus transportation through digital bus trackin
 ## 🌐 Let's Connect
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/khushi-daf-a028b3385/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
   <a href="https://github.com/khushidaf">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
