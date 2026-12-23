@@ -1,35 +1,91 @@
 <h1 align="center">Hi 👋, I'm Khushi Daf</h1>
-<h3 align="center">B.TECH CSE Student|Learning to code|Exploring technology|Turning ideas into projects.</h3>
+<h3 align="center">B.Tech CSE Student | Aspiring Software Developer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=khushidaf&label=Profile%20views&color=0e75b6&style=flat" alt="khushidaf" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=khushidaf" alt="khushidaf" /></a> </p>
-
-- 🔭 I’m currently working on **Personal Coding Projects**
-
-- 🌱 I’m currently learning **C++,DSA,HTML,CSS**
-
-- 👯 I’m looking to collaborate on **Open Source & Web Development Projects**
-
-- 💬 Ask me about **C PROGRAMMING,C++,STUDENT PROJECTS**
-
-- 📫 How to reach me **ugf25cs062@jitnagpur.edu.in**
-
-- 📄 Know about my experiences [https://www.linkedin.com/in/khushi-daf-a028b3385?utm_source=share_via&utm_content=profile&utm_medium=member_android](https://www.linkedin.com/in/khushi-daf-a028b3385?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-
-- ⚡ Fun fact **Turning Ideas into Something Meaningful.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/khushi daf" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="khushi daf" height="30" width="40" /></a>
-<a href="https://instagram.com/khush.iiiii16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="khush.iiiii16" height="30" width="40" /></a>
+<p align="center">
+  Passionate about learning, building projects and exploring new technologies.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://github.com/khushidaf">
+    <img src="https://komarev.com/ghpvc/?username=khushidaf&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views"/>
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=khushidaf&show_icons=true&locale=en&layout=compact" alt="khushidaf" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=khushidaf&show_icons=true&locale=en" alt="khushidaf" /></p>
+## 👩‍💻 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=khushidaf&" alt="khushidaf" /></p>
+- 🎓 B.Tech Computer Science Engineering Student
+- 🌱 Currently learning C++, DSA, HTML and CSS
+- 💻 Exploring software development and web technologies
+- 🚀 Interested in building real-world projects
+- 🤝 Open to learning, collaboration and open-source projects
+- 🎯 Working towards becoming a skilled software developer
+
+---
+
+## 🛠️ Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,git,github,vscode" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=khushidaf&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushidaf&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://streak-stats.demolab.com/?user=khushidaf&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khushidaf&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
+
+---
+
+## 🚀 Featured Project
+
+### 🚌 Smart Campus Bus Tracking System
+
+A campus transportation management project designed to simplify college transportation.
+
+- Real-time bus tracking
+- Student and driver management
+- Route and schedule management
+- Centralized administration
+
+🔗 **Project Repository:**
+[Smart Campus Bus Tracking](https://github.com/khushidaf/Smart-Campus-Bus-Tracking)
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/khushi-daf-a028b3385/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/khushidaf">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Learning every day, building step by step, growing with every commit."</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
