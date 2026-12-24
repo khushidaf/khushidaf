@@ -1,106 +1,119 @@
 <div align="center">
 
-# KHUSHI DAF
+# 👋 Hey, I'm Khushi Daf!
 
-<img src="https://readme-typing-svg.demolab.com?font=Arial&weight=600&size=23&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=B.Tech+CSE+Student;Aspiring+Software+Developer" alt="Animated Introduction"/>
+### 🎓 B.Tech CSE Student | Aspiring Software Developer
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Passionate+About+Technology;Learning+DSA+%26+Web+Development;Building+Creative+Projects;Turning+Ideas+Into+Reality" />
 
 <p>
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=khushidaf&label=Profile%20Views&color=blueviolet&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/khushidaf?label=Followers&style=flat-square&color=blue" />
 </p>
 
 </div>
 
 ---
 
-## ABOUT ME
+## 💫 About Me
 
-Hello! I'm Khushi, a Computer Science Engineering student passionate about programming and technology.
+Hello! I'm **Khushi Daf**, a Computer Science Engineering student who loves exploring technology and creating meaningful digital experiences.
 
 - 🎓 Pursuing B.Tech in Computer Science Engineering.
-- 💻 Interested in Software Development.
-- 🌱 Currently learning C++ and Web Development.
-- 🚀 Exploring new technologies and building projects.
-- 🎯 Focused on improving my technical and problem-solving skills.
+- 💻 Interested in Software Development & Full Stack Development.
+- 🌱 Currently learning C++, DSA, HTML, CSS & JavaScript.
+- 🚀 Working on practical projects and improving my coding skills.
+- 🧠 Believe in continuous learning and problem-solving.
+- 🤝 Open to learning, teamwork and collaboration.
 
 ---
 
-## TECHNICAL SKILLS
+## 🛠️ Tech Stack & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,html,css" />
+### Programming Languages
+<img src="https://skillicons.dev/icons?i=c,cpp,js" />
 
-</div>
+### Web Development
+<img src="https://skillicons.dev/icons?i=html,css,js" />
 
-<p align="center">
-<b>Development Tool:</b> Dev-C++
-</p>
-
----
-
-## FEATURED PROJECT
-
-### Smart Campus Bus Tracking System
-
-A web-based campus transportation project designed to make bus-related information easily accessible to students.
-
-**Key Features**
-- Student, Driver and Admin modules.
-- Bus routes and schedules.
-- Live bus location tracking concept.
-- Estimated Time of Arrival (ETA).
-
-**Technologies Used:** React, TypeScript, Tailwind CSS, Local Storage.
-
----
-
-## GITHUB STATISTICS
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=github_dark" />
+### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
 
 ---
 
-## CONTRIBUTION STREAK
+## 🚀 Featured Project
+
+### 🚌 Smart Campus Bus Tracking System
+
+A smart campus transportation project designed to make college bus tracking easier and more convenient.
+
+**Key Features:**
+- 📍 Live bus location tracking
+- 🗺️ Route and schedule information
+- ⏱️ Estimated arrival time
+- 🔔 Student notifications
+- 👨‍💻 Admin, Driver & Student dashboards
+
+**Tech Used:** React, TypeScript, Tailwind CSS
+
+---
+
+## 📈 GitHub Analytics
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true" width="70%" alt="GitHub Streak"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=khushidaf&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushidaf&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## CONTRIBUTION ACTIVITY
+## 🔥 Contribution Streak
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
+<img src="https://streak-stats.demolab.com?user=khushidaf&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## CONNECT WITH ME
+## 🐍 Contribution Graph
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://raw.githubusercontent.com/khushidaf/khushidaf/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+## 🎯 Current Goals
+
+- 📚 Strengthening Data Structures & Algorithms.
+- 🌐 Learning Full Stack Web Development.
+- 💡 Building real-world projects.
+- 🏆 Improving problem-solving skills.
+- 💼 Preparing for software development opportunities.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/khushidaf">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/khushi-daf-a028b3385/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
@@ -109,6 +122,8 @@ A web-based campus transportation project designed to make bus-related informati
 
 <div align="center">
 
-**Keep Learning. Keep Building. Keep Growing.**
+### ✨ "Learning today, building tomorrow."
+
+⭐ Thanks for visiting my profile!
 
 </div>
