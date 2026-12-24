@@ -1,129 +1,93 @@
-<div align="center">
-
-# 👋 Hey, I'm Khushi Daf!
+# Hi 👋, I'm Khushi Daf
 
 ### 🎓 B.Tech CSE Student | Aspiring Software Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Passionate+About+Technology;Learning+DSA+%26+Web+Development;Building+Creative+Projects;Turning+Ideas+Into+Reality" />
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=khushidaf&label=Profile%20Views&color=blueviolet&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/khushidaf?label=Followers&style=flat-square&color=blue" />
-</p>
-
-</div>
+Welcome to my GitHub profile! I'm passionate about technology, coding, problem-solving, and building creative projects.
 
 ---
 
-## 💫 About Me
-
-Hello! I'm **Khushi Daf**, a Computer Science Engineering student who loves exploring technology and creating meaningful digital experiences.
+## 👩‍💻 About Me
 
 - 🎓 Pursuing B.Tech in Computer Science Engineering.
-- 💻 Interested in Software Development & Full Stack Development.
 - 🌱 Currently learning C++, DSA, HTML, CSS & JavaScript.
-- 🚀 Working on practical projects and improving my coding skills.
-- 🧠 Believe in continuous learning and problem-solving.
-- 🤝 Open to learning, teamwork and collaboration.
+- 💻 Interested in Software Development and Web Development.
+- 🚀 Exploring new technologies and building projects.
+- 🤝 Always excited to learn, grow, and collaborate.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack
 
-<div align="center">
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,git,github,vscode" />
+</p>
 
-### Programming Languages
-<img src="https://skillicons.dev/icons?i=c,cpp,js" />
-
-### Web Development
-<img src="https://skillicons.dev/icons?i=html,css,js" />
-
-### Tools & Platforms
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-
-</div>
+**Currently Learning:** Data Structures & Algorithms and Web Development.
 
 ---
 
-## 🚀 Featured Project
+## 📂 Featured Projects
 
 ### 🚌 Smart Campus Bus Tracking System
 
-A smart campus transportation project designed to make college bus tracking easier and more convenient.
-
-**Key Features:**
-- 📍 Live bus location tracking
-- 🗺️ Route and schedule information
-- ⏱️ Estimated arrival time
-- 🔔 Student notifications
-- 👨‍💻 Admin, Driver & Student dashboards
-
-**Tech Used:** React, TypeScript, Tailwind CSS
+- Real-time campus bus tracking concept.
+- Student, Driver and Admin modules.
+- Route and schedule management.
+- Designed to make campus transportation smarter.
 
 ---
 
-## 📈 GitHub Analytics
+## 📊 GitHub Statistics
 
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=khushidaf&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushidaf&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=khushidaf&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushidaf&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+</p>
 
 ---
 
-## 🔥 Contribution Streak
+## 🔥 GitHub Contribution Streak
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=khushidaf&theme=tokyonight&hide_border=true" />
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=khushidaf&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-## 🐍 Contribution Graph
+## 📈 Contribution Activity
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/khushidaf/khushidaf/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khushidaf&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
 
 ---
 
-## 🎯 Current Goals
+## 🌐 Connect With Me
 
-- 📚 Strengthening Data Structures & Algorithms.
-- 🌐 Learning Full Stack Web Development.
-- 💡 Building real-world projects.
-- 🏆 Improving problem-solving skills.
-- 💼 Preparing for software development opportunities.
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/khushidaf">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/khushi-daf-a028b3385/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</div>
+<p align="left">
+  <a href="https://github.com/khushidaf">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/khushi-daf-a028b3385/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-<div align="center">
+## 💫 My Goals
 
-### ✨ "Learning today, building tomorrow."
+- 📚 Strengthen my programming fundamentals.
+- 💡 Improve problem-solving and DSA skills.
+- 🌐 Build real-world web development projects.
+- 🚀 Grow as a Software Developer.
 
-⭐ Thanks for visiting my profile!
+---
 
-</div>
+<p align="center">
+  <b>✨ Learning Every Day | Building Step by Step | Growing Together ✨</b>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! 
+</p>
